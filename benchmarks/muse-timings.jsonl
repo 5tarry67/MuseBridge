@@ -1,0 +1,10 @@
+{"lookup_status": 200, "elapsed": 1.482, "vm_available": true}
+{"connection_ready_s": 3.06}
+{"turn": 1, "ok": true, "pre_send_s": 0.679, "ack_s": 1.121, "first_s": 3.367, "final_text_s": 3.367, "complete_s": 3.71, "chars": 2, "text_updates": 1, "first_is_prefix": true}
+{"turn": 2, "ok": true, "pre_send_s": 0.394, "ack_s": 0.714, "first_s": 2.641, "final_text_s": 2.641, "complete_s": 2.674, "chars": 4, "text_updates": 1, "first_is_prefix": true, "context_ok": true}
+{"turn": 3, "ok": true, "pre_send_s": 0.285, "ack_s": 0.61, "first_s": 2.18, "final_text_s": 2.18, "complete_s": 5.586, "chars": 28, "text_updates": 9, "first_is_prefix": true}
+{"turn": 4, "ok": true, "pre_send_s": 0.3, "ack_s": 0.935, "first_s": 1.722, "final_text_s": 2.377, "complete_s": 2.591, "chars": 31, "text_updates": 10, "first_is_prefix": true}
+{"turn": 5, "ok": true, "pre_send_s": 0.306, "ack_s": 0.719, "first_s": 2.523, "final_text_s": 2.571, "complete_s": 2.842, "chars": 11, "text_updates": 3, "first_is_prefix": true}
+{"turn": 6, "ok": true, "pre_send_s": 0.293, "ack_s": 0.705, "first_s": 1.245, "final_text_s": 1.567, "complete_s": 2.271, "chars": 43, "text_updates": 15, "first_is_prefix": true}
+{"turn": 7, "ok": true, "pre_send_s": 0.29, "ack_s": 0.617, "first_s": 1.59, "final_text_s": 1.796, "complete_s": 2.1, "chars": 40, "text_updates": 12, "first_is_prefix": true}
+{"completed": 7, "medians": {"first_s": 2.18, "complete_s": 2.674}}

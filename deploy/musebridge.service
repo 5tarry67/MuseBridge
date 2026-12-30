@@ -1,0 +1,36 @@
+[Unit]
+Description=MuseBridge QQ Official Bot <-> Native Muse Bridge
+After=network-online.target musegadget.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Dedicated unprivileged user so the `muse-gadget` command account cannot read
+# /etc/musebridge/.env (QQ AppSecret) or /var/lib/musebridge (inbox/dedup state).
+User=musebridge
+Group=musebridge
+# Grant socket access to /run/musegadget/musegadget.sock via the muse-gadget group.
+SupplementaryGroups=muse-gadget
+
+WorkingDirectory=/opt/musebridge
+EnvironmentFile=/etc/musebridge/.env
+ExecStart=/usr/bin/node /opt/musebridge/src/index.mjs
+
+Restart=always
+RestartSec=5
+UMask=0077
+
+# Hardening
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/musebridge
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictRealtime=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

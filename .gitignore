@@ -1,0 +1,28 @@
+# Environment & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.age
+sdk_token
+identity.json
+pairing.json
+
+# Runtime state & logs
+data/
+logs/
+tmp/
+*.jsonl
+!benchmarks/*.jsonl
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+
+# Local tooling / OS
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

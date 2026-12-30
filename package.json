@@ -1,0 +1,24 @@
+{
+  "name": "musebridge",
+  "version": "0.1.0",
+  "description": "Unofficial self-hosted bridge connecting QQ Official Bot API v2 to native Meta Muse via the official Muse Gadget SDK.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test test/*.test.mjs experimental/lab.test.mjs",
+    "test:core": "node --test test/*.test.mjs",
+    "test:lab": "node --test experimental/lab.test.mjs",
+    "check": "node --check src/index.mjs src/config.mjs src/qq/qq-api.mjs src/qq/ws-gateway.mjs src/muse/muse-client.mjs src/storage/jsonl-store.mjs src/bridge/media.mjs src/bridge/router.mjs"
+  },
+  "keywords": [
+    "muse",
+    "muse-gadget-sdk",
+    "qq-bot",
+    "bridge",
+    "self-hosted"
+  ]
+}
