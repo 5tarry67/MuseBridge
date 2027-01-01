@@ -26,3 +26,9 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# Extended gateway local files
+gateway.env
+gateway/state/
+gateway/stickers/
+gateway/owner-files/

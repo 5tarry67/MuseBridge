@@ -2,6 +2,8 @@
 
 English | [简体中文](README.zh-CN.md)
 
+> **[部署扩展网关 · 中文快速上手](gateway/README.md)** · The optional gateway adds owner-only uploads, quoted group images, stickers, follow-ups and opt-in streaming. Use `npm run gateway:doctor` and `npm run start:gateway`. The original `npm start` entry and its feature matrix below are unchanged. Run one entry per bot.
+
 An unofficial, self-hosted bridge that connects **QQ Official Bot API v2** (WebSocket) to **native Meta Muse** via the official [Meta Muse Gadget Linux SDK](https://github.com/meta/muse-gadget-sdk), preserving Muse's native persona, dedicated side-chat context, memory, and tool capabilities—even on a **headless cloud VPS without Bluetooth**.
 
 > **Disclaimer (Unofficial Community Project)**

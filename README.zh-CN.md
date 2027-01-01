@@ -2,6 +2,9 @@
 
 [English](README.md) | 简体中文
 
+> **[第一次部署扩展网关？从中文安装指南开始](gateway/README.md)**
+> 支持主人私聊收文件、群引用看图、表情包、消息合并和可选流式。用 `npm run gateway:doctor` 自检，`npm run start:gateway` 启动。下文介绍原版 `npm start`，同一机器人只运行一个入口。
+
 一个非官方、自部署的轻量桥接项目：通过 **QQ 官方机器人 API v2（WebSocket）** 与官方 [Meta Muse Gadget Linux SDK](https://github.com/meta/muse-gadget-sdk)，将**原生 Meta Muse** 接入 QQ，完整保留 Muse 原生人格、专属侧聊上下文、记忆与工具能力，并支持在**无蓝牙的云端 Linux VPS（如 AWS EC2 Ubuntu 24.04）**上长期稳定运行。
 
 > **免责声明（非官方社区项目）**

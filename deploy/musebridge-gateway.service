@@ -1,0 +1,29 @@
+[Unit]
+Description=MuseBridge extended QQ gateway
+After=network-online.target musegadget.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=musebridge
+Group=musebridge
+SupplementaryGroups=muse-gadget
+WorkingDirectory=/opt/musebridge
+Environment=MUSEBRIDGE_CONFIG=/etc/musebridge/gateway.env
+ExecStart=/usr/bin/node /opt/musebridge/gateway/start.mjs
+Restart=on-failure
+RestartSec=8
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/musebridge-gateway
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictRealtime=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

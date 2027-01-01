@@ -9,7 +9,12 @@
   },
   "scripts": {
     "start": "node src/index.mjs",
-    "test": "node --test test/*.test.mjs experimental/lab.test.mjs",
+    "test": "node --test test/*.test.mjs experimental/lab.test.mjs gateway/test/*.test.mjs",
+    "test:gateway": "node --test gateway/test/*.test.mjs",
+    "gateway:identify": "node gateway/start.mjs identify",
+    "gateway:doctor": "node gateway/start.mjs doctor",
+    "gateway:panel": "node gateway/start.mjs panel",
+    "start:gateway": "node gateway/start.mjs",
     "test:core": "node --test test/*.test.mjs",
     "test:lab": "node --test experimental/lab.test.mjs",
     "check": "node --check src/index.mjs src/config.mjs src/qq/qq-api.mjs src/qq/ws-gateway.mjs src/muse/muse-client.mjs src/storage/jsonl-store.mjs src/bridge/media.mjs src/bridge/router.mjs"
